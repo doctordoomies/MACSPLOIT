@@ -29,6 +29,16 @@
       "sha": "a88f56445d15ee2a97c6479ac190b116ded1ac55",
       "source": "Dependabot PR #74",
       "reason": "Reviewed zip 8.6.0 -> 9.0.1 dependency update retained in main history after merge (manifest entry was omitted when #74 merged, leaving the identity audit red on main)."
+    },
+    {
+      "sha": "cafcf6a4e1d99d0e2b25f048d371ff70e0ca6c30",
+      "source": "Dependabot PR #97",
+      "reason": "Reviewed rustls 0.23.45 -> 0.23.46 dependency update retained in main history after merge (manifest entry was omitted when #97 merged, leaving the identity audit red on main)."
+    },
+    {
+      "sha": "62f24bfc395a5d496ec8b00d143ddd0ebc350f30",
+      "source": "Dependabot PR #104",
+      "reason": "Reviewed cargo-minor-patch group update (12 crates, including zip 9.10.0 for the critical zip advisory) so it stays trusted once merged."
     }
   ]
 }
